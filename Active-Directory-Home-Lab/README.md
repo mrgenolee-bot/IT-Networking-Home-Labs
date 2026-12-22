@@ -73,6 +73,31 @@ PROJECT IMPLEMENTATION
 
     * Verified mapped network drives and access permissions.
 
+## PROJECT SCREENSHOTS
+
+### 1. Active Directory Users and Computers
+![Active Directory Users and Computers](Screenshots/01-02-Active-Directory-Users-and-Computers.png)
+
+### 2. Security Groups and Users
+![Security Groups and Users](Screenshots/03-Security-Groups-and-Users.png)
+
+### 3. DNS Configuration
+![DNS Configuration](Screenshots/04-DNS-Configuration.png)
+
+### 4. DHCP Configuration
+![DHCP Configuration](Screenshots/05-DHCP-Configuration.png)
+
+### 5. Group Policy Management
+![Group Policy Management](Screenshots/06-Group-Policy-Management.png)
+
+### 6. DHCP Active Lease Verification
+
+Successfully verified that the Windows Server DHCP service assigned an IP address to the Windows 11 client and registered the active lease.
+
+![DHCP Active Lease](Screenshots/DHCP-Active-Lease.png)
+### 7. Windows 11 Client and Shared Folders
+
+![Windows 11 Client and Shared Folders](Screenshots/Window%2011%20Client%20with%20Shared%20folders.png)
 
 PROJECT RESULTS
 
@@ -111,3 +136,5 @@ SKILLS DEMONSTRATED
   * Network Troubleshooting
 
   * IT Problem Solving
+
+
