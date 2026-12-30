@@ -275,3 +275,85 @@ Geno Lee
 CompTIA A+ | CompTIA Security+
 
 IT Support | Systems Administration | Networking
+
+
+---
+
+## 11. Project Screenshots and Validation Evidence
+
+The following screenshots document the implementation,
+security testing, troubleshooting, and validation
+performed throughout this hands-on IAM project.
+
+### Departmental Access Control
+
+![Department Access Denied](Screenshots/01-Department-Access-Denied.png)
+
+Unauthorized access to departmental resources was
+successfully restricted.
+
+### Automated Network Drive Mapping
+
+![Mapped Network Drives](Screenshots/02-Mapped-Network-Drives.png)
+
+Departmental network drives displayed on the Windows 11 domain workstation.
+
+### Security Group Membership
+
+![Finance Group Membership](Screenshots/03-Finance-Group-Membership.png)
+
+Used command-line tools to inspect user identity and security group membership.
+
+### Principle of Least Privilege
+
+![Read-Only File Access Denied](Screenshots/04-ReadOnly-File-Access-Denied.png)
+
+Tested file modification restrictions for a read-only Finance user.
+
+### Employee Offboarding and Security Auditing
+
+![Account Disabled Event 4725](Screenshots/05-Account-Disabled-Event-4725.png)
+
+Windows Security Event ID 4725 recorded the administrative account disablement.
+
+### Kerberos Authentication Investigation
+
+![Kerberos Authentication Event 4624](Screenshots/06-Kerberos-Authentication-Event-4624.png)
+
+Investigated successful authentication recorded after the account was disabled.
+
+### SMB Session Investigation
+
+![SMB Session Reestablished](Screenshots/07-SMB-Session-Reestablished.png)
+
+Investigated the reestablishment of an SMB session following session termination.
+
+### Kerberos Ticket Inspection
+
+![Zero Cached Kerberos Tickets](Screenshots/08-Kerberos-Zero-Cached-Tickets.png)
+
+Inspected cached Kerberos tickets during the security investigation. The exact cause of the observed authentication behavior was not conclusively established.
+
+### Post-Purge Access Validation
+
+![Post-Purge Write Test](Screenshots/09-Post-Purge-Write-Test.png)
+
+Performed additional resource access testing following Kerberos ticket purging.
+
+### Disabled Account with Active SMB Session
+
+![Disabled Account Active SMB Session](Screenshots/10-Disabled-Account-Active-SMB-Session.png)
+
+Identified an active SMB session associated with a disabled Active Directory account.
+
+### Disabled Account Login Rejection
+
+![Disabled Account Login Rejected](Screenshots/11-Disabled-Account-Login-Rejected.png)
+
+Verified that the disabled employee account could not complete a new interactive domain sign-in.
+
+### SMB Session Termination
+
+![SMB Session Termination](Screenshots/12-SMB-Session-Termination.png)
+
+Terminated the remaining SMB session using PowerShell and verified that no matching session remained at the time of testing.
