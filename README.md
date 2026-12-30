@@ -51,6 +51,27 @@ Designed, configured, and tested a simulated small-business network supporting f
 
 [View Cisco Packet Tracer Networking Lab](./Cisco-Packet-Tracer-Networking-Lab)
 
+---
+
+### Project 3: Active Directory — Identity and Access Management (IAM)
+
+Expanded my Active Directory home lab to simulate enterprise identity management, departmental resource security, employee lifecycle administration, and authentication troubleshooting.
+
+**Key accomplishments:**
+
+- Implemented Role-Based Access Control (RBAC).
+- Enforced the Principle of Least Privilege.
+- Configured NTFS and SMB share permissions.
+- Automated network drive mapping using Group Policy.
+- Simulated employee onboarding, transfers, and offboarding.
+- Investigated Kerberos authentication and cached tickets.
+- Analyzed Windows Security Event Logs.
+- Identified and terminated active SMB sessions.
+- Troubleshot DNS, time synchronization, and Group Policy failures.
+- Documented security validation with supporting screenshots.
+
+[View Identity and Access Management Project](./Active-Directory-Home-Lab/Identity-and-Access-Management)
+
 ## Tools and Technologies
 
 - Microsoft Windows
